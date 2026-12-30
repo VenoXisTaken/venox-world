@@ -1,0 +1,642 @@
+Kart resimleri Wikipedia ve Wikimedia Commons'tan alındı. Yazar ve lisans bilgisi her resmin sayfasında.
+
+Köpek: https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg
+Kedi: https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg
+Tilki: https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg
+Ayı: https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg
+Panda: https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG
+Koala: https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg
+Kaplan: https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg
+Aslan: https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg
+Leopar: https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg
+İnek: https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg
+Domuz: https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg
+Koyun: https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg
+Keçi: https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg
+Deve: https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg
+Zürafa: https://commons.wikimedia.org/wiki/File:Giraffe_Mikumi_National_Park.jpg
+Fil: https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg
+Gergedan: https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg
+Su aygırı: https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg
+Fare: https://commons.wikimedia.org/wiki/File:Mouse_white_background.jpg
+Hamster: https://commons.wikimedia.org/wiki/File:Golden_hamster_front_1.jpg
+Tavşan: https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_-_euqirneto_-_419737670_(cropped).jpeg
+Sincap: https://commons.wikimedia.org/wiki/File:Squirrel_posing.jpg
+Kirpi: https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg
+Yarasa: https://commons.wikimedia.org/wiki/File:Big-eared-townsend-fledermaus.jpg
+Maymun: https://commons.wikimedia.org/wiki/File:Macaca_mulatta_(22886604281).jpg
+Goril: https://commons.wikimedia.org/wiki/File:Male_gorilla_in_SF_zoo.jpg
+Orangutan: https://commons.wikimedia.org/wiki/File:Tanjung_Puting30477.jpg
+Kurt: https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg
+At: https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg
+Eşek: https://commons.wikimedia.org/wiki/File:Donkey_in_Clovelly%2C_North_Devon%2C_England.jpg
+Zebra: https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha%2C_2014.jpg
+Geyik: https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg
+Kanguru: https://commons.wikimedia.org/wiki/File:Red_kangaroo_-_melbourne_zoo.jpg
+Tembel hayvan: https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg
+Su samuru: https://commons.wikimedia.org/wiki/File:Fischotter%2C_Lutra_Lutra.JPG
+Kokarca: https://commons.wikimedia.org/wiki/File:Skunk_about_to_spray.jpg
+Rakun: https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg
+Lama: https://commons.wikimedia.org/wiki/File:Llamas%2C_Vernagt-Stausee%2C_Italy.jpg
+Kunduz: https://commons.wikimedia.org/wiki/File:American_Beaver.jpg
+Porsuk: https://commons.wikimedia.org/wiki/File:European_badger_(Meles_meles_taxus)_Drenthe.jpg
+Ahtapot: https://commons.wikimedia.org/wiki/File:Octopus2.jpg
+Kalamar: https://commons.wikimedia.org/wiki/File:Sepioteuthis_sepioidea_(Caribbean_Reef_Squid).jpg
+Karides: https://commons.wikimedia.org/wiki/File:Heterocarpus_ensifer.jpg
+Istakoz: https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg
+Yengeç: https://commons.wikimedia.org/wiki/File:Cancer_pagurus.jpg
+Balon balığı: https://commons.wikimedia.org/wiki/File:Tetraodon-hispidus.jpg
+Palyaço balığı: https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg
+Yunus: https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg
+Balina: https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg
+Köpek balığı: https://commons.wikimedia.org/wiki/File:White_shark.jpg
+Fok: https://commons.wikimedia.org/wiki/File:Common_seal_(Phoca_vitulina)_2.jpg
+Salyangoz: https://commons.wikimedia.org/wiki/File:Snail1web.jpg
+Mercan: https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg
+Denizanası: https://commons.wikimedia.org/wiki/File:Six-Sea-Nettles.jpg
+İstiridye: https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_p1040848.jpg
+Kaplumbağa: https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg
+Timsah: https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg
+Kurbağa: https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg
+Penguen: https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg
+Kartal: https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg
+Ördek: https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg
+Baykuş: https://commons.wikimedia.org/wiki/File:Bubo_bubo_3_(Martin_Mecnarowski).jpg
+Papağan: https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg
+Flamingo: https://commons.wikimedia.org/wiki/File:American_Flamingo_JG.jpg
+Tavus kuşu: https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg
+Güvercin: https://commons.wikimedia.org/wiki/File:Columba_livia_(Rock_Dove%2C_wild)%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg
+Kuğu: https://commons.wikimedia.org/wiki/File:CygneVaires.jpg
+Dodo: https://commons.wikimedia.org/wiki/File:Oxford_Dodo_display.jpg
+Horoz: https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg
+Hindi: https://commons.wikimedia.org/wiki/File:Male_north_american_turkey_supersaturated.jpg
+Kaz: https://commons.wikimedia.org/wiki/File:Sunset_Park_-_Las_Vegas_(11044584144).jpg
+Karga: https://commons.wikimedia.org/wiki/File:Carrion_crow_2022_04_05_05_02.jpg
+Arı: https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg
+Kelebek: https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg
+Uğur böceği: https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg
+Karınca: https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg
+Hamam böceği: https://commons.wikimedia.org/wiki/File:American-cockroach.jpg
+Sivrisinek: https://commons.wikimedia.org/wiki/File:Aedes_aegypti.jpg
+Örümcek: https://commons.wikimedia.org/wiki/File:Araneus_diadematus_MHNT_Femelle_Fronton.jpg
+Akrep: https://commons.wikimedia.org/wiki/File:Female_Emperor_Scorpion.jpg
+Çekirge: https://commons.wikimedia.org/wiki/File:American_Bird_Grasshopper.jpg
+Solucan: https://commons.wikimedia.org/wiki/File:Eisenia_foetida_R.H._(8).JPG
+Tırtıl: https://commons.wikimedia.org/wiki/File:Chenille_de_Grand_porte_queue_(macaon).jpg
+Yılan: https://commons.wikimedia.org/wiki/File:Trimeresurus_sabahi_fucatus%2C_Banded_pit_viper_-_Takua_Pa_District%2C_Phang-nga_Province_(46710893582).jpg
+Kertenkele: https://commons.wikimedia.org/wiki/File:Lacerta_agilis_male_2014_G1.jpg
+Ekmek: https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG
+Kruvasan: https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg
+Simit: https://commons.wikimedia.org/wiki/File:Simit-2x.JPG
+Baget: https://commons.wikimedia.org/wiki/File:Baguettes%2C_Paris%2C_France_-_panoramio.jpg
+Pankek: https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg
+Waffle: https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg
+Peynir: https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg
+Tavuk budu: https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg
+Biftek: https://commons.wikimedia.org/wiki/File:Steak_with_shitaki_mushrooms.jpg
+Hamburger: https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg
+Patates kızartması: https://commons.wikimedia.org/wiki/File:French_Fries.JPG
+Pizza: https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg
+Sosisli: https://commons.wikimedia.org/wiki/File:Hot_dog_with_mustard.png
+Sandviç: https://commons.wikimedia.org/wiki/File:Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg
+Tako: https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg
+Dürüm: https://commons.wikimedia.org/wiki/File:Rolled_kebab.jpg
+Döner: https://commons.wikimedia.org/wiki/File:D%C3%B6ner_kebab_slicing.jpg
+Falafel: https://commons.wikimedia.org/wiki/File:Falafels_2.jpg
+Sahanda yumurta: https://commons.wikimedia.org/wiki/File:Fried_Egg_2.jpg
+Güveç: https://commons.wikimedia.org/wiki/File:Turkish_earthenware_pots_or_guvech.jpg
+Makarna: https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg
+Salata: https://commons.wikimedia.org/wiki/File:Salad_platter.jpg
+Tereyağı: https://commons.wikimedia.org/wiki/File:%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_(cropped).JPG
+Suşi: https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg
+Ramen: https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg
+Pilav: https://commons.wikimedia.org/wiki/File:Afghan_Palo.jpg
+Mantı: https://commons.wikimedia.org/wiki/File:Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_(cropped).jpg
+Dondurma: https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg
+Donut: https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg
+Kurabiye: https://commons.wikimedia.org/wiki/File:2ChocolateChipCookies.jpg
+Yaş pasta: https://commons.wikimedia.org/wiki/File:Delicious_Birthday_Cake_(14346969741).jpg
+Kapkek: https://commons.wikimedia.org/wiki/File:Cupcakes%2C_chocolate_and_strawberry_flavour.jpg
+Turta: https://commons.wikimedia.org/wiki/File:Top_down_view_of_peach_pie_(722379748).jpg
+Çikolata: https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg
+Şeker: https://commons.wikimedia.org/wiki/File:Candy_in_Damascus.jpg
+Lolipop: https://commons.wikimedia.org/wiki/File:Farbenfrohe_Lollipops%2C_Austria.jpg
+Puding: https://commons.wikimedia.org/wiki/File:Blanc-manger_on_glass_platter%2C_full_view.jpg
+Bal: https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg
+Süt: https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg
+Kahve: https://commons.wikimedia.org/wiki/File:T%C3%BCrk_Kahvesi_-_Bakir_Cezve.jpg
+Çay: https://commons.wikimedia.org/wiki/File:Turkish_tea2.jpg
+Meyve suyu: https://commons.wikimedia.org/wiki/File:Orangejuice.jpg
+Gazoz: https://commons.wikimedia.org/wiki/File:Glass_of_Cola.jpg
+Buz: https://commons.wikimedia.org/wiki/File:Ice_cubes_openphoto.jpg
+Üzüm: https://commons.wikimedia.org/wiki/File:Grapes%2C_Rostov-on-Don%2C_Russia.jpg
+Kavun: https://commons.wikimedia.org/wiki/File:Meloen_vrucht_met_bloem.jpg
+Karpuz: https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg
+Mandalina: https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG
+Limon: https://commons.wikimedia.org/wiki/File:P1030323.JPG
+Misket limonu: https://commons.wikimedia.org/wiki/File:Lime_Blossom.jpg
+Muz: https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg
+Ananas: https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg
+Mango: https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg
+Elma: https://commons.wikimedia.org/wiki/File:Pink_lady_and_cross_section.jpg
+Yeşil elma: https://commons.wikimedia.org/wiki/File:Granny_smith_and_cross_section.jpg
+Armut: https://commons.wikimedia.org/wiki/File:Pears.jpg
+Şeftali: https://commons.wikimedia.org/wiki/File:Illustration_Prunus_persica_clean_no_descr.jpg
+Kiraz: https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg
+Çilek: https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg
+Yaban mersini: https://commons.wikimedia.org/wiki/File:Blueberries.jpg
+Kivi: https://commons.wikimedia.org/wiki/File:Actinidia_fruits.jpg
+Domates: https://commons.wikimedia.org/wiki/File:Tomato_je.jpg
+Zeytin: https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg
+Hindistan cevizi: https://commons.wikimedia.org/wiki/File:Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg
+Avokado: https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG
+Patlıcan: https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG
+Patates: https://commons.wikimedia.org/wiki/File:Patates.jpg
+Havuç: https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg
+Mısır: https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg
+Acı biber: https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg
+Dolmalık biber: https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg
+Salatalık: https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg
+Marul: https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_SB.jpg
+Brokoli: https://commons.wikimedia.org/wiki/File:Broccoli_and_cross_section_edit.jpg
+Sarımsak: https://commons.wikimedia.org/wiki/File:Allium_sativum_Woodwill_1793.jpg
+Soğan: https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg
+Yer fıstığı: https://commons.wikimedia.org/wiki/File:Arachis_hypogaea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-163.jpg
+Kuru fasulye: https://commons.wikimedia.org/wiki/File:Snijboon_peulen_Phaseolus_vulgaris.jpg
+Kestane: https://commons.wikimedia.org/wiki/File:Ch%C3%A2taignier_120807_1.jpg
+Zencefil: https://commons.wikimedia.org/wiki/File:Koeh-146-no_text.jpg
+Bezelye: https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg
+Mantar: https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg
+Buğday: https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg
+Bal kabağı: https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg
+Öğretmen: https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg
+Hâkim: https://commons.wikimedia.org/wiki/File:ICJ-CJI_hearing_1.jpg
+Çiftçi: https://commons.wikimedia.org/wiki/File:Woman_at_work%2C_Gujarat.jpg
+Aşçı: https://commons.wikimedia.org/wiki/File:Ribot_Theodule_The_Cook_And_The_Cat-1.jpg
+Tamirci: https://commons.wikimedia.org/wiki/File:2008-04-17_1989_Saab_900_Turbo_getting_new_tyres.jpg
+Kaynakçı: https://commons.wikimedia.org/wiki/File:AlfredPalmerwelder1.jpg
+Bilim insanı: https://commons.wikimedia.org/wiki/File:Pierre_and_Marie_Curie.jpg
+Şarkıcı: https://commons.wikimedia.org/wiki/File:Ah_cricket_20122_(7364759010).jpg
+Pilot: https://commons.wikimedia.org/wiki/File:Lt_Mike_Hunter_1.jpg
+Astronot: https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903.jpg
+İtfaiyeci: https://commons.wikimedia.org/wiki/File:FiremenFightBurningBarn.jpg
+Polis: https://commons.wikimedia.org/wiki/File:Day_273_-_West_Midlands_Police_-_Policing_outside_the_Bullring_(8033001219).jpg
+Dedektif: https://commons.wikimedia.org/wiki/File:Sherlock_Holmes_Portrait_Paget.jpg
+Asker: https://commons.wikimedia.org/wiki/File:2ID_Recon_Baghdad.jpg
+İnşaat işçisi: https://commons.wikimedia.org/wiki/File:Viaduct_construction_(8683442563).jpg
+Berber: https://commons.wikimedia.org/wiki/File:Iranian_barber.jpg
+Kasap: https://commons.wikimedia.org/wiki/File:Wiki_Loves_Mett_P1020898.JPG
+Fotoğrafçı: https://commons.wikimedia.org/wiki/File:Photograph_of_a_Photographer.jpg
+Balıkçı: https://commons.wikimedia.org/wiki/File:Belgian_Fishermen_in_the_British_Fishing_Village_of_Brixham%2C_Devon_in_1944_TR1868.jpg
+Dalgıç: https://commons.wikimedia.org/wiki/File:Diving_stage.jpg
+Postacı: https://commons.wikimedia.org/wiki/File:NYPL_1814_postman.jpg
+Dişçi: https://commons.wikimedia.org/wiki/File:US_Navy_030124-N-1328C-510_Navy_dentist_treats_patients_aboard_ship.jpg
+Veteriner: https://commons.wikimedia.org/wiki/File:Surgery_performed_on_a_domestic_cat.jpg
+Madenci: https://commons.wikimedia.org/wiki/File:Trepca_Miners_(24876825).jpeg
+Marangoz: https://commons.wikimedia.org/wiki/File:PalmercarpenterA.jpg
+Terzi: https://commons.wikimedia.org/wiki/File:A_Tailor_at_Work_(6920059143).jpg
+Çiçekçi: https://commons.wikimedia.org/wiki/File:A_Parisian_Flower_Market.jpg
+Kütüphaneci: https://commons.wikimedia.org/wiki/File:Jennifer_Crowell%2C_56th_Force_Support_Squadron_library_director%2C_helps_Airman_1st_Class_Zoie_Cox%2C_56th_Fighter_Wing_Public_Affairs_photojournalist%2C_find_an_entry_in_a_book_April_8%2C_2019%2C_at_Luke_Air_Force_Base%2C_Ariz.jpg
+Gazeteci: https://commons.wikimedia.org/wiki/File:Phoenix_Heinz_Abel_1.jpg
+Sihirbaz: https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_051.jpg
+DJ: https://commons.wikimedia.org/wiki/File:Pete_Rock_%40_The_Brookyln_Bowl_in_2016.jpg
+Eczacı: https://commons.wikimedia.org/wiki/File:Man_consults_with_pharmacist_(2).jpg
+Gemi kaptanı: https://commons.wikimedia.org/wiki/File:Kristina_Regina_wheelhouse.jpg
+Arıcı: https://commons.wikimedia.org/wiki/File:Beekeeper_2017_Honeybee_Conservancy%2C_College_of_DuPage.jpg
+Fırıncı: https://commons.wikimedia.org/wiki/File:USS_John_C._Stennis_baker.jpg
+Palyaço: https://commons.wikimedia.org/wiki/File:Auguste_clown_reading_a_book_upside-down.jpg
+Cankurtaran: https://commons.wikimedia.org/wiki/File:Lifeguard_jumping_into_action%2C_Ocean_City%2C_June_27_%2C2007.jpg
+Kamyon şoförü: https://commons.wikimedia.org/wiki/File:Truckdriver.jpg
+Öğrenci: https://commons.wikimedia.org/wiki/File:High_school_students%2C_SAS_Pudong.jpg
+Boyacı: https://commons.wikimedia.org/wiki/File:House_painters_in_Capri_(cropped).jpg
+Futbol: https://commons.wikimedia.org/wiki/File:Football_in_Bloomington%2C_Indiana%2C_1995.jpg
+Basketbol: https://commons.wikimedia.org/wiki/File:USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_(2751923597).jpg
+Amerikan futbolu: https://commons.wikimedia.org/wiki/File:Bears_v_Packers_02_(cropped).jpg
+Beyzbol: https://commons.wikimedia.org/wiki/File:2023_World_Baseball_Classic_-_Italy_vs_Japan.jpg
+Tenis: https://commons.wikimedia.org/wiki/File:2013_Australian_Open_-_Guillaume_Rufin.jpg
+Voleybol: https://commons.wikimedia.org/wiki/File:Brasil_vence_a_Fran%C3%A7a_no_v%C3%B4lei_masculino_1037987-15.08.2016_ffz-6369.jpg
+Ragbi: https://commons.wikimedia.org/wiki/File:2014_Women's_Six_Nations_Championship_-_France_Italy_(51).jpg
+Bilardo: https://commons.wikimedia.org/wiki/File:Eight_Ball_Rack_2005_SeanMcClean.jpg
+Masa tenisi: https://commons.wikimedia.org/wiki/File:Mondial_Ping_-_Men's_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg
+Badminton: https://commons.wikimedia.org/wiki/File:Olympics_2012_Mixed_Doubles_Final.jpg
+Buz hokeyi: https://commons.wikimedia.org/wiki/File:Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_(33744033514).jpg
+Çim hokeyi: https://commons.wikimedia.org/wiki/File:Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_(FR92)_-_2024-07-27_-_28.jpg
+Lakros: https://commons.wikimedia.org/wiki/File:UNC_Lacrosse.jpg
+Kriket: https://commons.wikimedia.org/wiki/File:Pollock_to_Hussey.jpg
+Boks: https://commons.wikimedia.org/wiki/File:Boxing_Tournament_in_Aid_of_King_George's_Fund_For_Sailors_at_the_Royal_Naval_Air_Station%2C_Henstridge%2C_Somerset%2C_July_1945_A29806.jpg
+Karate: https://commons.wikimedia.org/wiki/File:Hanashiro_Chomo.jpg
+Golf: https://commons.wikimedia.org/wiki/File:Golfer_swing.jpg
+Snowboard: https://commons.wikimedia.org/wiki/File:Snowboarding.jpg
+Paraşüt: https://commons.wikimedia.org/wiki/File:Parachute_Descent.jpg
+Halter: https://commons.wikimedia.org/wiki/File:Kuo_Hsing-chun_at_her_final_round_in_2024_Summer_Olympics_2024-08-09.jpg
+Güreş: https://commons.wikimedia.org/wiki/File:Wrestling_at_the_2016_Summer_Olympics%2C_Gazyumov_vs_Andriitsev_6.jpg
+Jimnastik: https://commons.wikimedia.org/wiki/File:Illia_Kovtun_performing_in_the_men's_parallel_bars_final_at_Paris_2024.png
+Eskrim: https://commons.wikimedia.org/wiki/File:Final_Trophee_Monal_2012_n08.jpg
+At yarışı: https://commons.wikimedia.org/wiki/File:GGF_Race5.jpg
+Sörf: https://commons.wikimedia.org/wiki/File:Mavericks_Surf_Contest_2010b.jpg
+Yüzme: https://commons.wikimedia.org/wiki/File:Depart4x100.jpg
+Su topu: https://commons.wikimedia.org/wiki/File:WaterPolo.JPG
+Kürek: https://commons.wikimedia.org/wiki/File:Harvard_Rowing_Crew_at_Henley_2004_-2.JPG
+Tırmanış: https://commons.wikimedia.org/wiki/File:Crack_climbing_in_Indian_Creek%2C_Utah.jpg
+Bisiklet: https://commons.wikimedia.org/wiki/File:Cycliste_%C3%A0_place_d'Italie-Paris_crop.jpg
+Dağ bisikleti: https://commons.wikimedia.org/wiki/File:Alexandra_Engen_2012_London_Olympics_002.jpg
+Okçuluk: https://commons.wikimedia.org/wiki/File:ArcheryGermanyEarly1980s-2.jpg
+Kaykay: https://commons.wikimedia.org/wiki/File:BackSmithGrind.jpg
+Paten: https://commons.wikimedia.org/wiki/File:Wednesday_Night_Skate_NYC-WNS_NYC_2022-06-29-Skating_into_Manhattanhenge-IMG_2069-FRD.webm
+Bowling: https://commons.wikimedia.org/wiki/File:10-pin-bowling-strike.gif
+Dart: https://commons.wikimedia.org/wiki/File:Darts_in_a_dartboard.jpg
+Kızak: https://commons.wikimedia.org/wiki/File:Mortensen_and_Griffall.jpg
+Curling: https://commons.wikimedia.org/wiki/File:Curling%2C_overall_view_of_the_Tim_Hortons_Brier_venue_-_Edmonton%2C_Canada.jpg
+Frizbi: https://commons.wikimedia.org/wiki/File:James_White_Flick.jpg
+Koşu: https://commons.wikimedia.org/wiki/File:Usain_Bolt_2012_Olympics_1.jpg
+Tüplü dalış: https://commons.wikimedia.org/wiki/File:Underwater_photograph_of_a_recreational_scuba_diver_in_Playa_del_Carmen_2006.jpg
+Satranç: https://commons.wikimedia.org/wiki/File:ChessSet.jpg
+Yelken: https://commons.wikimedia.org/wiki/File:Regattafeld_vor_Laboe.jpg
+Formula 1: https://commons.wikimedia.org/wiki/File:2010_Malaysian_GP_opening_lap.jpg
+Otomobil: https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg
+Taksi: https://commons.wikimedia.org/wiki/File:TAXI.jpg
+Cip: https://commons.wikimedia.org/wiki/File:2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg
+Otobüs: https://commons.wikimedia.org/wiki/File:LTZ1328-19-20241030-160332.jpg
+Troleybüs: https://commons.wikimedia.org/wiki/File:S5A-0062_at_Wusong_Rd%2C_Tanggu_Rd_(20251029065137).jpg
+Polis arabası: https://commons.wikimedia.org/wiki/File:Washington_DC_Metropolitan_Police_Department_Dodge_Charger_No._1605.jpg
+Ambulans: https://commons.wikimedia.org/wiki/File:Stockholm%2C_ambulans%2C_2014%2C_21.jpg
+İtfaiye aracı: https://commons.wikimedia.org/wiki/File:Dublin_Fire_Brigade_Pump_Ladder_D32.jpg
+Kamyonet: https://commons.wikimedia.org/wiki/File:Ford_F-150_crew_cab_--_05-28-2011.jpg
+Kamyon: https://commons.wikimedia.org/wiki/File:2001_Ford_F-250_Super_Duty_XL_regular_cab_flatbed%2C_front_left%2C_05-17-2025.jpg
+Tır: https://commons.wikimedia.org/wiki/File:Peterbilt_359_Classic_(1977)_pic2.JPG
+Traktör: https://commons.wikimedia.org/wiki/File:Ford_8N.jpg
+Vespa: https://commons.wikimedia.org/wiki/File:PerthVespa.jpg
+Motosiklet: https://commons.wikimedia.org/wiki/File:Istockphoto-114285168-612x612.jpg
+Bisiklet: https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg
+Elektrikli scooter: https://commons.wikimedia.org/wiki/File:Xiaomi_M365_blanche.jpg
+Buharlı tren: https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg
+Metro: https://commons.wikimedia.org/wiki/File:Istanbul_Metro_Logo.svg
+Tramvay: https://commons.wikimedia.org/wiki/File:Istanbul_Istiklal_cad._tram_-_Galatasaray_Lisesi.JPG
+Monoray: https://commons.wikimedia.org/wiki/File:Chongqing_Rail_Transit_Line_3_Monorail_Train_near_Xuetangwan_Station.jpg
+Teleferik: https://commons.wikimedia.org/wiki/File:Expo2000_seilbahn1.jpg
+Yolcu uçağı: https://commons.wikimedia.org/wiki/File:B-747_Iberia.jpg
+Pervaneli uçak: https://commons.wikimedia.org/wiki/File:Cessna_172S_Skyhawk_SP%2C_Private_JP6817606.jpg
+Helikopter: https://commons.wikimedia.org/wiki/File:VH-SUF_Taking_Off.jpg
+Yelkenli: https://commons.wikimedia.org/wiki/File:Sloop_Example.svg
+Sürat teknesi: https://commons.wikimedia.org/wiki/File:Motorboat_at_Kankaria_lake.JPG
+Yat: https://commons.wikimedia.org/wiki/File:Bavaria_Cruiser_45.jpg
+Yolcu gemisi: https://commons.wikimedia.org/wiki/File:Icon_of_the_Seas_Puerto_Rico_2025_(cropped).jpg
+Feribot: https://commons.wikimedia.org/wiki/File:Emin_Kul.jpg
+Kano: https://commons.wikimedia.org/wiki/File:Morris-canoe-600.jpg
+Tuk tuk: https://commons.wikimedia.org/wiki/File:Bajaj_RE_4S_CNG_-_Three-wheeler_-_New_Delhi_2014-05-06_0889_(cropped).JPG
+Paraşüt: https://commons.wikimedia.org/wiki/File:Powered_Paraglider-001.jpg
+Kızak: https://commons.wikimedia.org/wiki/File:Volunteer_Mushing_on_Wonder_Lake_(7065286379).jpg
+Kaykay: https://commons.wikimedia.org/wiki/File:Hainerberg_Skate_Park_Now_Open_(6317086).jpg
+Tekerlekli sandalye: https://commons.wikimedia.org/wiki/File:Man_in_wheelchair_with_AFO_braces_and_crutches_b.jpg
+Market arabası: https://commons.wikimedia.org/wiki/File:Frau_mit_Einkaufswagen_(37939692236).jpg
+Asansör: https://commons.wikimedia.org/wiki/File:Spalding_Building%2C_Portland%2C_Oregon_(2012)_-_15.JPG
+Kanepe: https://commons.wikimedia.org/wiki/File:2009-05-16_Main_office_lobby_at_Hampton_Forest_Apartments.jpg
+Yatak: https://commons.wikimedia.org/wiki/File:2008-04-12_Freilichtmuseum_Detmold_(11).jpg
+Kapı: https://commons.wikimedia.org/wiki/File:L-door.png
+Sandalye: https://commons.wikimedia.org/wiki/File:Set_of_fourteen_side_chairs_MET_DP110780.jpg
+Klozet: https://commons.wikimedia.org/wiki/File:Toilet_photo.jpg
+Duş: https://commons.wikimedia.org/wiki/File:IMG_Duschender.jpg
+Küvet: https://commons.wikimedia.org/wiki/File:Clawfoot_bathtub.jpg
+Ayna: https://commons.wikimedia.org/wiki/File:Mirror.jpg
+Pencere: https://commons.wikimedia.org/wiki/File:Atua_Kosua_shrine4.jpg
+Süpürge: https://commons.wikimedia.org/wiki/File:Numatic_Henry_vacuum_cleaner_(3308986870)_(cropped).jpg
+Tuvalet kâğıdı: https://commons.wikimedia.org/wiki/File:Toiletpapier_(Gobran111).jpg
+Kova: https://commons.wikimedia.org/wiki/File:Gotland-Bottarve_Museumshof_07.jpg
+Sabun: https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg
+Diş fırçası: https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg
+Bulaşık süngeri: https://commons.wikimedia.org/wiki/File:%C3%89ponge_type_3_(1).jpg
+Yangın tüpü: https://commons.wikimedia.org/wiki/File:Wheeled_fire_extinguisher.jpg
+Oyuncak ayı: https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg
+Tablo: https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg
+Mum: https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg
+Anahtar: https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg
+Makas: https://commons.wikimedia.org/wiki/File:Standard_household_scissors.jpg
+Çatal bıçak: https://commons.wikimedia.org/wiki/File:Assorted_forks.jpg
+Kaşık: https://commons.wikimedia.org/wiki/File:Soup_Spoon.jpg
+Çaydanlık: https://commons.wikimedia.org/wiki/File:Black_tea_pot_cropped.jpg
+Kavanoz: https://commons.wikimedia.org/wiki/File:PreservedFood1.jpg
+Televizyon: https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg
+Cep telefonu: https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone%2C_2015-04-16.jpg
+Dizüstü bilgisayar: https://commons.wikimedia.org/wiki/File:Laptop_collage.jpg
+Oyun kolu: https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg
+Çalar saat: https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg
+Ampul: https://commons.wikimedia.org/wiki/File:Gluehlampe_01_KMJ.png
+Fiş: https://commons.wikimedia.org/wiki/File:French-power-socket.jpg
+Pil: https://commons.wikimedia.org/wiki/File:AA_matchstick-1.jpg
+Çekiç: https://commons.wikimedia.org/wiki/File:Magnum_25116_claw_hammer_(cropped%2C_dust_removed).jpg
+Tornavida: https://commons.wikimedia.org/wiki/File:Screw_Driver_display.jpg
+Merdiven: https://commons.wikimedia.org/wiki/File:Ladder.webp
+El feneri: https://commons.wikimedia.org/wiki/File:LED_Flashlights.jpg
+Radyo: https://commons.wikimedia.org/wiki/File:Icom_IC-R7000_radio_receiver.jpg
+İğne iplik: https://commons.wikimedia.org/wiki/File:A_depiction_of_needle.JPG
+Şemsiye: https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg
+Çöp kovası: https://commons.wikimedia.org/wiki/File:Waste_container_in_Japan.jpg
+Saksı çiçeği: https://commons.wikimedia.org/wiki/File:Orkide_i_finstua_mot_vest.jpg
+Jilet: https://commons.wikimedia.org/wiki/File:Navaja_francesa.jpg
+Kitap: https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg
+Mıknatıs: https://commons.wikimedia.org/wiki/File:Magnetite_sample_with_neodymium_magnet.jpg
+Gözlük: https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg
+Güneş gözlüğü: https://commons.wikimedia.org/wiki/File:Allef_Vinicius_2016-10-20_(Unsplash)_(cropped).jpg
+Laboratuvar önlüğü: https://commons.wikimedia.org/wiki/File:Forskerspirer_fra_By%C3%A5sen_videreg%C3%A5ende_skole_(6188348946).jpg
+Reflektörlü yelek: https://commons.wikimedia.org/wiki/File:Warnweste_gelb.jpg
+Kravat: https://commons.wikimedia.org/wiki/File:Memphis_tie_1A.JPG
+Tişört: https://commons.wikimedia.org/wiki/File:Woman_in_a_V-Neck_T-Shirt.jpg
+Kot pantolon: https://commons.wikimedia.org/wiki/File:Jeans.jpg
+Atkı: https://commons.wikimedia.org/wiki/File:100%25_Kaschmir_Wolle_vonk_kaschmirprodukte.de.jpg
+Eldiven: https://commons.wikimedia.org/wiki/File:Centre_de_Documentaci%C3%B3_Museu_T%C3%A8xtil_de_Terrassa-_Reserves-_Teixits-_Guants002.JPG
+Mont: https://commons.wikimedia.org/wiki/File:FalatJulian.PortretAntoniegoWodzickiego.1900.ws.jpg
+Çorap: https://commons.wikimedia.org/wiki/File:HandKnittedWhiteLaceSock.jpg
+Elbise: https://commons.wikimedia.org/wiki/File:Afternoon_ensemble_MET_63.212a-b_CP4.jpg
+Kimono: https://commons.wikimedia.org/wiki/File:Two_young_maiko_in_Seirai-in_Temple_02.jpg
+Sari: https://commons.wikimedia.org/wiki/File:Sari_on_mannequin_for_demo.jpg
+Bluz: https://commons.wikimedia.org/wiki/File:Striped_Bow_Neck_Blouse_and_a_Navy_Blue_Mini_Skirt_(18966025833).jpg
+Bozuk para cüzdanı: https://commons.wikimedia.org/wiki/File:ML_-_Geldbeutel.jpg
+Kol çantası: https://commons.wikimedia.org/wiki/File:Mi'kmaq_porcupine_quill_purse_(40412695490).jpg
+Portföy çanta: https://commons.wikimedia.org/wiki/File:Mi'kmaq_porcupine_quill_purse_(40412695490).jpg
+Sırt çantası: https://commons.wikimedia.org/wiki/File:Rucksack1.jpg
+Parmak arası terlik: https://commons.wikimedia.org/wiki/File:Flip_flops.jpg
+Klasik ayakkabı: https://commons.wikimedia.org/wiki/File:Parts_of_a_shoe_-_Oxford_brogue_with_toe_cap.jpg
+Spor ayakkabı: https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg
+Dağ botu: https://commons.wikimedia.org/wiki/File:Wanderlust.jpg
+Babet: https://commons.wikimedia.org/wiki/File:Table_full_of_ballerina_shoes.jpg
+Topuklu ayakkabı: https://commons.wikimedia.org/wiki/File:High-heeled_shoes_on_display_in_Huangpu%2C_Shanghai_(20180211145140).jpg
+Sandalet: https://commons.wikimedia.org/wiki/File:Men's_size_10_Sandals.jpg
+Bale pabucu: https://commons.wikimedia.org/wiki/File:PointeShoes.jpg
+Çizme: https://commons.wikimedia.org/wiki/File:Cliff_Climbers_Combat_boot_Shoes_Blast.png
+Taç: https://commons.wikimedia.org/wiki/File:Saint_Edward's_Crown.jpg
+Hasır şapka: https://commons.wikimedia.org/wiki/File:Silent_film_comic_Charley_Chase_(SAYRE_21396).jpg
+Silindir şapka: https://commons.wikimedia.org/wiki/File:1910_top_hat.jpg
+Mezuniyet kepi: https://commons.wikimedia.org/wiki/File:LinusPaulingGraduation1922.jpg
+Beyzbol şapkası: https://commons.wikimedia.org/wiki/File:Basecap_New_York_Yankees.jpg
+Miğfer: https://commons.wikimedia.org/wiki/File:Mk_VII_Helmet_MOD_45150536.jpg
+Ruj: https://commons.wikimedia.org/wiki/File:Applying_red_lipstick_-_model_Eve_Casini.jpg
+Yüzük: https://commons.wikimedia.org/wiki/File:Ring_Ruby.jpg
+Kol saati: https://commons.wikimedia.org/wiki/File:Rolex_Oyster_Perpetual_with_a_%22Jubliee%22_dial.jpg
+Evrak çantası: https://commons.wikimedia.org/wiki/File:Briefcase-photo.jpg
+Tarak: https://commons.wikimedia.org/wiki/File:Plastic_comb%2C_2015-06-07.jpg
+Yelpaze: https://commons.wikimedia.org/wiki/File:Brise_Fan_LACMA_M.78.108.10.jpg
+Bavul: https://commons.wikimedia.org/wiki/File:Suitcase1.jpg
+Hastane: https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg
+Banka: https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg
+Otel: https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg
+Okul: https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0_%E2%84%962_%D0%B3._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%82%D1%83%D1%80%D1%8C%D0%B8%D0%BD%D1%81%D0%BA%D0%B0.jpg
+Bakkal: https://commons.wikimedia.org/wiki/File:Westside_Market_in_Manhattan%2C_NYC_IMG_5615.JPG
+AVM: https://commons.wikimedia.org/wiki/File:2018_Mall_of_America_01.jpg
+Fabrika: https://commons.wikimedia.org/wiki/File:Wolfsburg_VW-Werk.jpg
+Kale: https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg
+Stadyum: https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg
+Müze: https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg
+Kamp alanı: https://commons.wikimedia.org/wiki/File:Camping_Tents_in_the_Woods.jpg
+Dönme dolap: https://commons.wikimedia.org/wiki/File:Ain_Dubai_View.jpg
+Lunapark: https://commons.wikimedia.org/wiki/File:Luna_Park_Melbourne_scenic_railway.jpg
+Atlıkarınca: https://commons.wikimedia.org/wiki/File:Man%C3%A8geLR1.jpg
+Sirk: https://commons.wikimedia.org/wiki/File:Barnum_%26_Bailey_clowns_and_geese2.jpg
+Benzinlik: https://commons.wikimedia.org/wiki/File:Mattoon_Service_Station_(pre-fabricated)%2C_angle_view%2C_National_%26_Washington_Boulevards%2C_Culver_City%2C_California_LOC_37555778230.jpg
+Plaj: https://commons.wikimedia.org/wiki/File:Race_point_(308191326).jpg
+Tren garı: https://commons.wikimedia.org/wiki/File:Rasimpa%C5%9Fa%2C_Haydarpa%C5%9Fa_%C4%B0skelesi%2C_Haydarpa%C5%9Fa_Gar_Binas%C4%B1_Yan%C4%B1%2C_34716_Kad%C4%B1k%C3%B6y-%C4%B0stanbul%2C_Turkey_-_panoramio.jpg
+Kütüphane: https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg
+Sinema: https://commons.wikimedia.org/wiki/File:Ptuj%2C_city_cinema.jpg
+Spor salonu: https://commons.wikimedia.org/wiki/File:Amsterdam_-_Gymnasium_-_0591.jpg
+Hamam: https://commons.wikimedia.org/wiki/File:Ali_Gholi_Agha_hammam%2C_Isfahan%2C_Iran.jpg
+Berber dükkânı: https://commons.wikimedia.org/wiki/File:Barberspole.jpg
+Kumarhane: https://commons.wikimedia.org/wiki/File:Caesars_Palace_Casino_(7980362756).jpg
+Akvaryum: https://commons.wikimedia.org/wiki/File:Amaterske_akvarium.jpg
+Çiftlik: https://commons.wikimedia.org/wiki/File:Church_Farm%2C_Stockton%2C_Norfolk_-_geograph.org.uk_-_1968544.jpg
+Liman: https://commons.wikimedia.org/wiki/File:Manhattan.jpg
+Köprü: https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg
+Cami: https://commons.wikimedia.org/wiki/File:Istanbul_(34223582516)_(cropped).jpg
+Kilise: https://commons.wikimedia.org/wiki/File:Husby-Sjuhundra_kyrka.jpg
+Mahkeme: https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights%2C_courtroom%2C_2014_(cropped).JPG
+Postane: https://commons.wikimedia.org/wiki/File:EdithburghPostOffice.JPG
+Karakol: https://commons.wikimedia.org/wiki/File:NYPD_Bx_42nd_Precinct_IMG_3248_HLG.jpg
+Gökdelenler: https://commons.wikimedia.org/wiki/File:Burj_Khalifa.jpg
+Çöl: https://commons.wikimedia.org/wiki/File:Rub_al_Khali_002.JPG
+Issız ada: https://commons.wikimedia.org/wiki/File:Desertisland.jpg
+Çeşme: https://commons.wikimedia.org/wiki/File:Sultan_Ahmet_III_Fountain_(48985208178).jpg
+Şantiye: https://commons.wikimedia.org/wiki/File:Construction_site_in_Cologne%2C_Germany_(2017).jpg
+Mezarlık: https://commons.wikimedia.org/wiki/File:Kerepesi_temet%C5%91_Budapest.jpg
+Kahvehane: https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg
+Nikâh salonu: https://commons.wikimedia.org/wiki/File:Hindu_wedding_rituals_b_(cropped).jpg
+Köy: https://commons.wikimedia.org/wiki/File:Bourton-on-the-Water_2010_PD_09.JPG
+Dünya: https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg
+Hilal: https://commons.wikimedia.org/wiki/File:Crescent_Moon_(cropped).JPG
+Dolunay: https://commons.wikimedia.org/wiki/File:FullMoon2020.jpg
+Güneş: https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg
+Kuyruklu yıldız: https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg
+Satürn: https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini%2C_rings_open_Better_Colour.png
+Samanyolu: https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg
+Yanardağ: https://commons.wikimedia.org/wiki/File:Augustine_volcano_Jan_24_2006_-_Cyrus_Read.jpg
+Dağ: https://commons.wikimedia.org/wiki/File:Mount_Elbert_and_horses.jpg
+Dalga: https://commons.wikimedia.org/wiki/File:Porto_Covo_Outubro_2014-3.jpg
+Hortum: https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg
+Gökkuşağı: https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg
+Şimşek: https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg
+Kar tanesi: https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg
+Kardan adam: https://commons.wikimedia.org/wiki/File:Snowman_in_Indiana_2014.jpg
+Ateş: https://commons.wikimedia.org/wiki/File:Large_bonfire.jpg
+Su damlası: https://commons.wikimedia.org/wiki/File:Water_drop_light_art_vijayanrajapuram_01.jpg
+Yağmur: https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg
+Sis: https://commons.wikimedia.org/wiki/File:A_foggy_winter_morning.jpg
+Bulut: https://commons.wikimedia.org/wiki/File:ISS-40_Thunderheads_near_Borneo.jpg
+Kaktüs: https://commons.wikimedia.org/wiki/File:Various_Cactaceae.jpg
+Çam ağacı: https://commons.wikimedia.org/wiki/File:Pinus_nigra_(subsp._nigra)_sl2.jpg
+Palmiye: https://commons.wikimedia.org/wiki/File:1859-Martinique.web.jpg
+Meşe ağacı: https://commons.wikimedia.org/wiki/File:Quercus_robur.jpg
+Ayçiçeği: https://commons.wikimedia.org/wiki/File:Sunflower_sky_backdrop.jpg
+Gül: https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg
+Lale: https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG
+Papatya: https://commons.wikimedia.org/wiki/File:Bellis_perennis_sl1.jpg
+Sümbül: https://commons.wikimedia.org/wiki/File:Hyacinth_-_Anglesey_Abbey.jpg
+Nilüfer: https://commons.wikimedia.org/wiki/File:2016_Kwiat_grzybieni_bia%C5%82ych_2.jpg
+Kiraz çiçeği: https://commons.wikimedia.org/wiki/File:Sakura_and_Moss_Pink_-_%E6%A1%9C(%E3%81%95%E3%81%8F%E3%82%89)%E3%81%A8%E8%8A%9D%E6%A1%9C(%E3%81%97%E3%81%B0%E3%81%96%E3%81%8F%E3%82%89).jpg
+Dört yapraklı yonca: https://commons.wikimedia.org/wiki/File:Four-leaf_Clover_Trifolium_repens_2.jpg
+Akçaağaç yaprağı: https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_002.jpg
+Kaya: https://commons.wikimedia.org/wiki/File:Balanced_Rock.jpg
+Odun: https://commons.wikimedia.org/wiki/File:%C5%A0palek_na_%C5%A1t%C3%ADp%C3%A1n%C3%AD.jpg
+Zehirli mantar: https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg
+Filiz: https://commons.wikimedia.org/wiki/File:Monocot_vs_dicot_crop_Pengo.jpg
+Kuş yuvası: https://commons.wikimedia.org/wiki/File:Acrocephalus_arundinaceus_nest_(cropped).jpg
+Kuş tüyü: https://commons.wikimedia.org/wiki/File:Types_de_plumes._-_Larousse_pour_tous%2C_-1907-1910-.jpg
+Gün batımı: https://commons.wikimedia.org/wiki/File:Full_cycle_of_a_Sunset_on_the_high_plains_of_the_Mojave_Desert.jpg
+DNA: https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png
+Uydu: https://commons.wikimedia.org/wiki/File:Two_3U_CubeSats.jpg
+Kemik: https://commons.wikimedia.org/wiki/File:Left_femur_of_extinct_elephant%2C_Alaska%2C_Ice_Age_Wellcome_L0057714.jpg
+Dinozor: https://commons.wikimedia.org/wiki/File:CM_Diplodocus.jpg
+T-Rex: https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg
+Kırmızı Başlıklı Kız: https://commons.wikimedia.org/wiki/File:Little_Red_Riding_Hood_-_J._W._Smith.jpg
+Pamuk Prenses: https://commons.wikimedia.org/wiki/File:Snow_White_and_the_Seven_Dwarfs_2.png
+Külkedisi: https://commons.wikimedia.org/wiki/File:Cendrillon.jpg
+Rapunzel: https://commons.wikimedia.org/wiki/File:Rapunzel-Paul-Hey.jpg
+Pinokyo: https://commons.wikimedia.org/wiki/File:Pinocchio.jpg
+Kurbağa Prens: https://commons.wikimedia.org/wiki/File:GmimmTheFrogPrince.gif
+Üç Küçük Domuz: https://commons.wikimedia.org/wiki/File:Three_little_pigs_and_mother_sow_-_Project_Gutenberg_eText_15661.jpg
+Uyuyan Güzel: https://commons.wikimedia.org/wiki/File:A_Child's_Book_of_Stories_The_Sleeping_Beauty.jpg
+Çizmeli Kedi: https://commons.wikimedia.org/wiki/File:Offterdinger_Der_gestiefelte_Kater_(1).jpg
+Nasreddin Hoca: https://commons.wikimedia.org/wiki/File:Nasreddin_(17th-century_miniature).jpg
+Keloğlan: https://commons.wikimedia.org/wiki/File:20250306_Kartal_Masal_M%C3%BCzesi_-_Kelo%C4%9Flan.jpg
+Alaaddin: https://commons.wikimedia.org/wiki/File:Alad.jpg
+Ali Baba: https://commons.wikimedia.org/wiki/File:%D7%A2%D7%9C%D7%99_%D7%91%D7%90%D7%91%D7%90_%D7%9E%D7%AA%D7%97%D7%91%D7%90_%D7%A2%D7%9C_%D7%94%D7%A2%D7%A5.jpg
+Denizci Sinbad: https://commons.wikimedia.org/wiki/File:Having_balanced_my_cargo_exactly.jpg
+Tepegöz: https://commons.wikimedia.org/wiki/File:Greek_vase_painting%2C_archaic_or_geometric%2C_Polyphemus%2C_Odysseus%2C_AM_Argos%2C_Argm09.jpg
+Şahmeran: https://commons.wikimedia.org/wiki/File:%C5%9Eahmaran.jpg
+Ejderha: https://commons.wikimedia.org/wiki/File:St_Catherine%2C_St_George_and_the_Dragon_(M%C3%A4staren_fr%C3%A5n_Kappenberg)_-_Nationalmuseum_-_18337_(brightened)%2C_draken.png
+Tek boynuzlu at: https://commons.wikimedia.org/wiki/File:Oftheunicorn.jpg
+Denizkızı: https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_A_Mermaid.jpg
+Peri: https://commons.wikimedia.org/wiki/File:Falero_Luis_Ricardo_Lily_Fairy_1888.jpg
+Vampir: https://commons.wikimedia.org/wiki/File:Bela_Lugosi_as_Dracula%2C_anonymous_photograph_from_1931%2C_Universal_Studios.jpg
+Zombi: https://commons.wikimedia.org/wiki/File:Zombie_haiti_ill_artlibre_jnl.png
+Büyücü: https://commons.wikimedia.org/wiki/File:Arthur-Pyle_The_Enchanter_Merlin.JPG
+Cadı: https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Magic_Circle.JPG
+Trol: https://commons.wikimedia.org/wiki/File:John_Bauer_1915.jpg
+Hayalet: https://commons.wikimedia.org/wiki/File:Hammersmith_Ghost.PNG
+Kurt adam: https://commons.wikimedia.org/wiki/File:WeirdTalesv36n2pg038_The_Werewolf_Howls.png
+Mumya: https://commons.wikimedia.org/wiki/File:Ramses_I_Mummy.jpg
+Anka kuşu: https://commons.wikimedia.org/wiki/File:Phoenix_(1583).svg
+Medusa: https://commons.wikimedia.org/wiki/File:Gorgona_pushkin.jpg
+Zeus: https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257.jpg
+Poseidon: https://commons.wikimedia.org/wiki/File:Statue_of_Poseidon_NAMA_235_(DerHexer)%2C_part_2.JPG
+Eros: https://commons.wikimedia.org/wiki/File:Eros_Farnese_N%C3%A1poles_05.jpg
+Herkül: https://commons.wikimedia.org/wiki/File:Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg
+Noel Baba: https://commons.wikimedia.org/wiki/File:Merry_Old_Santa_Claus_by_Thomas_Nast.jpg
+Şövalye: https://commons.wikimedia.org/wiki/File:Codex_Manesse_Hartmann_von_Aue.jpg
+Nazar boncuğu: https://commons.wikimedia.org/wiki/File:Kapadokya'dan_Nazar_Boncu%C4%9Fu.jpg
+Kristal küre: https://commons.wikimedia.org/wiki/File:A_crystal_ball_at_work.jpg
+Fareli Köyün Kavalcısı: https://commons.wikimedia.org/wiki/File:Pied_piper.jpg
+Jack ve Fasulye Sırığı: https://commons.wikimedia.org/wiki/File:Journeys_through_Bookland_-_a_new_and_original_plan_for_reading_applied_to_the_world's_best_literature_for_children_(1922)_(14783256495).jpg
+Ağustos Böceği: https://commons.wikimedia.org/wiki/File:The_Ant_and_the_Grasshopper_by_Charles_H._Bennett.jpg
+Albert Einstein: https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg
+Isaac Newton: https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton%2C_1689_(brightened).jpg
+Nikola Tesla: https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg
+Thomas Edison: https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg
+Leonardo da Vinci: https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png
+Van Gogh: https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg
+Mozart: https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg
+Beethoven: https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler's_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg
+Shakespeare: https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor%2C_edited.jpg
+Kleopatra: https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg
+Jül Sezar: https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg
+Napolyon: https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg
+Büyük İskender: https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg
+Cengiz Han: https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg
+Fatih Sultan Mehmet: https://commons.wikimedia.org/wiki/File:Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg
+Kanuni Sultan Süleyman: https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg
+Evliya Çelebi: https://commons.wikimedia.org/wiki/File:Evliya_Celebi_by_Piros_Rost%C3%A1s_Bea_(2014)_in_Eger%2C_2016_Hungary.jpg
+Barbaros Hayreddin: https://commons.wikimedia.org/wiki/File:Hayreddin_-_Algeria_Fine_Art_Museum.jpg
+Piri Reis: https://commons.wikimedia.org/wiki/File:Piri_reis.jpg
+Kristof Kolomb: https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg
+Marco Polo: https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png
+Macellan: https://commons.wikimedia.org/wiki/File:Ferdinand_Magellan.jpg
+Galileo: https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff
+Charles Darwin: https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg
+Marie Curie: https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg
+Sigmund Freud: https://commons.wikimedia.org/wiki/File:Sigmund_Freud%2C_by_Max_Halberstadt_(cropped).jpg
+Arşimet: https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg
+Pisagor: https://commons.wikimedia.org/wiki/File:Pythagoras_in_the_Roman_Forum%2C_Colosseum.jpg
+Sokrates: https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg
+Kopernik: https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus_MOT.jpg
+Neil Armstrong: https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg
+Wright Kardeşler: https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg
+Graham Bell: https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg
+Gutenberg: https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_2016_(cropped).jpg
+Alfred Nobel: https://commons.wikimedia.org/wiki/File:Alfred_Nobel3.jpg
+Charlie Chaplin: https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg
+Houdini: https://commons.wikimedia.org/wiki/File:Harry_Handcuff_Houdini_Crop.jpg
+Nefertiti: https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg
+Tutankhamun: https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg
+Robin Hood: https://commons.wikimedia.org/wiki/File:Robin_Hood_on_a_Horse.jpg
+Jeanne d'Arc: https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg
+Frida Kahlo: https://commons.wikimedia.org/wiki/File:Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg
+Louis Pasteur: https://commons.wikimedia.org/wiki/File:Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg
+Alexander Fleming: https://commons.wikimedia.org/wiki/File:Synthetic_Production_of_Penicillin_TR1468.jpg
+Agatha Christie: https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster)%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_(cropped).jpg
+Amerigo Vespucci: https://commons.wikimedia.org/wiki/File:Amerigo_Vespucci_(with_turban)_-_cropped.jpg
+Temel Reis: https://commons.wikimedia.org/wiki/File:Popeye_transparent.png
+Sherlock Holmes: https://commons.wikimedia.org/wiki/File:Sherlock_Holmes_Portrait_Paget.jpg
+Drakula: https://commons.wikimedia.org/wiki/File:Bela_Lugosi_as_Dracula.jpg
+Frankenstein: https://commons.wikimedia.org/wiki/File:Frankenstein%2C_or_the_Modern_Prometheus_(Revised_Edition%2C_1831)_Creature.jpg
+GTA: https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_logo_series.svg
+Valorant: https://commons.wikimedia.org/wiki/File:Valorant_logo_-_pink_color_version.svg
+League of Legends: https://commons.wikimedia.org/wiki/File:League_of_Legends_2019_vector.svg
+Tetris: https://commons.wikimedia.org/wiki/File:Tetris_logo_2019.svg
+Memati: https://commons.wikimedia.org/wiki/File:G%C3%BCrkan_Uygun_portresi.jpg
+Züğürt Ağa: https://commons.wikimedia.org/wiki/File:%C5%9Eener_%C5%9Een.jpg
+Selvi Boylum Al Yazmalım: https://commons.wikimedia.org/wiki/File:Turkan_Soray_1310395.jpg
+Tarkan ve Kurt: https://commons.wikimedia.org/wiki/File:Kartal_Tibet.jpg
+Arif (G.O.R.A.): https://commons.wikimedia.org/wiki/File:YilmazCem_(cropped).jpg
+Yahşi Batı: https://commons.wikimedia.org/wiki/File:%C3%96zkan_U%C4%9Fur_(Arif_V_216_%C4%B0zmir_galas%C4%B1).jpg
+Deli Emin: https://commons.wikimedia.org/wiki/File:Y%C4%B1lmaz_Erdo%C4%9Fan.jpg
+Eşkıya Baran: https://commons.wikimedia.org/wiki/File:%C5%9Eener_%C5%9Een.jpg
+Hokkabaz: https://commons.wikimedia.org/wiki/File:Cem_Y%C4%B1lmaz_2019_03.png
+Behzat Ç.: https://commons.wikimedia.org/wiki/File:Erdal_Be%C5%9Fik%C3%A7io%C4%9Flu_a%C3%A7%C4%B1klama_yaparken_(cropped)_1.jpg
+Ezel: https://commons.wikimedia.org/wiki/File:Kenan_%C4%B0mirzal%C4%B1o%C4%9Flu.jpg
+Ertuğrul Gazi: https://commons.wikimedia.org/wiki/File:Engin_Altan_D%C3%BCzyatan_%C4%B0zmir_01_(cropped)_01.jpg
+Hürrem Sultan: https://commons.wikimedia.org/wiki/File:Meryem_Sarah_Uzerli.jpg
+Bihter: https://commons.wikimedia.org/wiki/File:Beren_Saat_2024_02_(cropped).png
+Behlül: https://commons.wikimedia.org/wiki/File:Kivanc-viki%2C.jpg
+Burhan Altıntop: https://commons.wikimedia.org/wiki/File:Engin_G%C3%BCnayd%C4%B1n.png
+İsmail Abi: https://commons.wikimedia.org/wiki/File:Serkan_keskin.png
+Erdal Bakkal: https://commons.wikimedia.org/wiki/File:Cengiz_Bozkurt_bc.jpg
+Mecnun: https://commons.wikimedia.org/wiki/File:Aliatay.png
+Yamaç Koçovalı: https://commons.wikimedia.org/wiki/File:Aras_Bulut_%C4%B0ynemli.jpg
+Rıza Baba: https://commons.wikimedia.org/wiki/File:Tar%C4%B1k_Akan.jpg
+İkinci Bahar: https://commons.wikimedia.org/wiki/File:Turkan_Soray_1310395.jpg
+Taşfırın Haluk: https://commons.wikimedia.org/wiki/File:Tamer_Karada%C4%9Fl%C4%B1.jpg
+Bez Bebek: https://commons.wikimedia.org/wiki/File:H%C3%A5ndlagede_dokker_fra_Andesfjellene_i_Peru.JPG
+Karagöz: https://commons.wikimedia.org/wiki/File:Turchia%2C_marionette_karagoz%2C_xx_secolo%2C_karag%C3%B6z_e_hacivat_(protagonista_e_antagonista)_02.jpg
+Hacivat: https://commons.wikimedia.org/wiki/File:Turchia%2C_marionette_karagoz%2C_xx_secolo%2C_karag%C3%B6z_e_hacivat_(protagonista_e_antagonista)_02.jpg
+Akasya Durağı: https://commons.wikimedia.org/wiki/File:Zeki_ALASYA.jpg
+İstanbul: https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(1973)_in_Istanbul.jpg
+Ankara: https://commons.wikimedia.org/wiki/File:Ataturk's_Mausoleum_(6225341313).jpg
+İzmir: https://commons.wikimedia.org/wiki/File:Izmir_square_clock_tower.jpg
+Bursa: https://commons.wikimedia.org/wiki/File:Uluda%C4%9F_-_Olympos_Misios.jpg
+Antalya: https://commons.wikimedia.org/wiki/File:P9271452_Hadrians_Gate.jpg
+Adana: https://commons.wikimedia.org/wiki/File:Hac%C4%B1k%C4%B1r%C4%B1_Varda_Demiryolu_K%C3%B6pr%C3%BCs%C3%BC.jpg
+Gaziantep: https://commons.wikimedia.org/wiki/File:ZeugmaMuseum1.jpg
+Şanlıurfa: https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l_Urfa2.jpg
+Konya: https://commons.wikimedia.org/wiki/File:Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg
+Kayseri: https://commons.wikimedia.org/wiki/File:Mount_Erciyes_(Argaeus)%2C_Turkey_(31870998063)_(cropped).jpg
+Trabzon: https://commons.wikimedia.org/wiki/File:Sumela_From_Across_Valley.JPG
+Rize: https://commons.wikimedia.org/wiki/File:Rize'den_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg
+Giresun: https://commons.wikimedia.org/wiki/File:Giresun_Ada.jpg
+Samsun: https://commons.wikimedia.org/wiki/File:Samsun_kolaj_(2018%2C_2).png
+Malatya: https://commons.wikimedia.org/wiki/File:Turgut_%C3%96zal_Tabiat_Park%C4%B1_G%C3%B6l.jpg
+Diyarbakır: https://commons.wikimedia.org/wiki/File:Diyarbakir_walls.JPG
+Mardin: https://commons.wikimedia.org/wiki/File:Mardin%2C_Mardin_Merkez-Mardin%2C_Turkey_-_panoramio_(1).jpg
+Van: https://commons.wikimedia.org/wiki/File:VAN_CAT.png
+Kars: https://commons.wikimedia.org/wiki/File:Ani_Harabeleri_2.jpg
+Ağrı: https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline_in_spring_(50mm).jpg
+Sivas: https://commons.wikimedia.org/wiki/File:Divrigi_Darussifa.JPG
+Tokat: https://commons.wikimedia.org/wiki/File:Tokat_Merkez.jpg
+Batman: https://commons.wikimedia.org/wiki/File:Hasankeyf_Castle.jpg
+Edirne: https://commons.wikimedia.org/wiki/File:Selimiye_Mosque_(15051985908)_(cropped).jpg
+Çanakkale: https://commons.wikimedia.org/wiki/File:Onderkokturk-canakkale01.jpg
+Tekirdağ: https://commons.wikimedia.org/wiki/File:Tekirda%C4%9F_Valilik.JPG
+Aydın: https://commons.wikimedia.org/wiki/File:Didymaion_front_AvL.JPG
+Muğla: https://commons.wikimedia.org/wiki/File:Paragliding_view_oludeniz_-_panoramio_(2).jpg
+Denizli: https://commons.wikimedia.org/wiki/File:Pamukkale%2C_Denizli_2026_68.jpg
+Manisa: https://commons.wikimedia.org/wiki/File:The_Bath-Gymnasium_complex_at_Sardis%2C_late_2nd_-_early_3rd_century_AD%2C_Sardis%2C_Turkey_(17098680002).jpg
+Afyonkarahisar: https://commons.wikimedia.org/wiki/File:Burgberg_Afyonkarahisar_01.jpg
+Isparta: https://commons.wikimedia.org/wiki/File:Damask_rose_pink.jpg
+Burdur: https://commons.wikimedia.org/wiki/File:Lake_Salda_in_June_2020.jpg
+Mersin: https://commons.wikimedia.org/wiki/File:K%C4%B1zkalesi_(Korykos)%2C_Mersin%2CTurkey_1.jpg
+Kahramanmaraş: https://commons.wikimedia.org/wiki/File:Dondurma_with_kabak.jpg
+Nevşehir: https://commons.wikimedia.org/wiki/File:G%C3%B6reme_town_and_valley_2015.JPG
+Eskişehir: https://commons.wikimedia.org/wiki/File:PorsukBridge_(28).jpg
+Kütahya: https://commons.wikimedia.org/wiki/File:Temple_of_Zeus%2C_its_construction_started_in_92_AD_and_continued_during_the_reign_of_Hadrian%2C_Aizanoi%2C_Turkey_(37853409502).jpg
+Bolu: https://commons.wikimedia.org/wiki/File:Bolu_Abant_Tabiat_Park%C4%B1_Havadan_G%C3%B6r%C3%BCn%C3%BCm_Sonbahar_-_T%C3%BCrkiye.jpg
+Zonguldak: https://commons.wikimedia.org/wiki/File:Zonguldak_51.jpg
+Kastamonu: https://commons.wikimedia.org/wiki/File:Kastamonu_Kalesi.jpg
+Çorum: https://commons.wikimedia.org/wiki/File:Lion_Gate%2C_Hattusa_13_(cropped).jpg
+Amasya: https://commons.wikimedia.org/wiki/File:Ye%C5%9Fil%C4%B1rmak2.jpg
+Artvin: https://commons.wikimedia.org/wiki/File:A%C3%87%C3%9C_%C5%9Eehir_Yerle%C5%9Fkesi.jpg
+Adıyaman: https://commons.wikimedia.org/wiki/File:Mount_Nemrut_-_East_Terrace_(4961323529).jpg
+Kırşehir: https://commons.wikimedia.org/wiki/File:Kircenter.jpg
+Niğde: https://commons.wikimedia.org/wiki/File:Ni%C4%9Fde_kalesi_ve_saat_kulesi.jpg
+Kocaeli: https://commons.wikimedia.org/wiki/File:Eskihisarkale3k.jpg
+Batman: https://commons.wikimedia.org/wiki/File:Batman%20Cosplay%20at%20NYCC%202017.jpg
+Kaptan Amerika: https://commons.wikimedia.org/wiki/File:Cosplay%20of%20Captain%20America%20at%20GalaxyCon%20Richmond%202020%20(49666535606).jpg
+Gollum: https://commons.wikimedia.org/wiki/File:Giant%20Gollum%20sculpture%20in%20Wellington%20Airport.jpg
+Buz pateni: https://commons.wikimedia.org/wiki/File:Skating%2C_man%2C_woman%2C_ice-skating_rink%2C_winter%2C_smile%2C_free_time_Fortepan_14348.jpg
+Kayak: https://commons.wikimedia.org/wiki/File:Alpine_skiing_pictogram.svg
+Termometre: https://commons.wikimedia.org/wiki/File:Mercury_Thermometer.jpg
+Sakarya: https://commons.wikimedia.org/wiki/File:TR_Sakarya_asv2021-10_img01_Lake_Sapanca_airview.jpg

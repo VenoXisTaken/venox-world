@@ -1,0 +1,8 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "modifyHeaders", "requestHeaders": [{ "header": "referer", "operation": "set", "value": "https://cheatglobal.com/" }] },
+    "condition": { "urlFilter": "||youtube.com/embed/", "resourceTypes": ["sub_frame"] }
+  }
+]

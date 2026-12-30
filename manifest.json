@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Stuck On Me: CheatGlobal masası",
+  "short_name": "Stuck On Me",
+  "description": "CheatGlobal'de 10 kişilik keçe kukla evi: buz hokeyi, iki kişilik çamur macerası, motosiklet simülatörü, F-16, amiral battı, jetski, yalancı masası.",
+  "version": "5.6.1",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "identity", "declarativeNetRequestWithHostAccess"],
+  "host_permissions": ["https://www.youtube.com/*", "https://open.spotify.com/*", "https://discord.com/api/webhooks/*", "https://www.tiktok.com/*", "https://vm.tiktok.com/*", "https://vt.tiktok.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_security_policy": { "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'" },
+  "action": { "default_title": "Stuck On Me'yi aç" },
+  "icons": { "16": "assets/icon16.png", "48": "assets/icon48.png", "128": "assets/icon128.png" },
+  "content_scripts": [
+    { "matches": ["https://cheatglobal.com/*", "https://*.cheatglobal.com/*"], "js": ["content.js"], "run_at": "document_idle" },
+    { "matches": ["https://open.spotify.com/*"], "js": ["spotify-oku.js"], "run_at": "document_idle" }
+  ],
+  "declarative_net_request": { "rule_resources": [{ "id": "youtube", "enabled": true, "path": "youtube.json" }] },
+  "web_accessible_resources": [
+    { "resources": ["game.html", "assets/icon48.png", "motor/index.html"], "matches": ["https://cheatglobal.com/*", "https://*.cheatglobal.com/*"] }
+  ]
+}
