@@ -12,5 +12,6 @@ async function ac({ room = '', db = '' } = {}) {
 }
 chrome.runtime.onMessage.addListener((m) => { if (m?.som === 'ayri') ac(m); else if (m?.som === 'otoyol') chrome.tabs.create({url:chrome.runtime.getURL('otoyol.html')}); });
 chrome.action.onClicked.addListener(() => ac());
-// güncelleme bitince eklenti kendini yeniler; açık olan oyun geri gelir
-chrome.storage.local.get('guncAc').then(({ guncAc: g }) => { if (!g) return; chrome.storage.local.remove('guncAc'); if (Date.now() - g.t > 6e4) return; if (g.sayfa === 'otoyol.html') chrome.tabs.create({ url: chrome.runtime.getURL('otoyol.html') }); else ac(); }).catch(() => {});
+// güncelleme bitince eklenti kendini yeniler; açık olan oyun geri gelir. İşçi yenilenmeden sonra yalnız dinlediği bir olayla uyanır: onInstalled bu yüzden var
+const geriAc = async () => { const { guncAc: g } = await chrome.storage.local.get('guncAc'); if (!g) return; await chrome.storage.local.remove('guncAc'); if (Date.now() - g.t > 6e4) return; if (g.sayfa === 'otoyol.html') await chrome.tabs.create({ url: chrome.runtime.getURL('otoyol.html') }); else await ac(); };
+chrome.runtime.onInstalled.addListener(() => { geriAc().catch(() => {}); });
