@@ -1,4 +1,4 @@
-# Stuck On Me
+# VenoX District
 
 Tarayıcıda arkadaşlarınla oynadığın ev ve Gece Otoyolu. Windows, Chrome ya da Brave.
 
@@ -6,7 +6,7 @@ Tarayıcıda arkadaşlarınla oynadığın ev ve Gece Otoyolu. Windows, Chrome y
 
 1. Yeşil **Code** düğmesinden **Download ZIP** de, zip'i silmeyeceğin bir klasöre çıkar.
 2. Adres çubuğuna `chrome://extensions` (Brave'de `brave://extensions`) yaz, sağ üstten **Geliştirici modu**nu aç.
-3. Eski Stuck On Me varsa kaldır. **Paketlenmemiş öğe yükle** de, içinde `manifest.json` olan klasörü seç.
+3. Eskisi (Stuck On Me) varsa kaldır. **Paketlenmemiş öğe yükle** de, içinde `manifest.json` olan klasörü seç.
 4. Aynı klasördeki `GUNCELLE.bat` dosyasına bir kez çift tıkla. Windows uyarırsa "Ek bilgi", "Yine de çalıştır".
 
 ## Güncelleme
